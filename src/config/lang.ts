@@ -11,8 +11,11 @@ const lang = {
       configuration: {
         title: 'Configuration',
       },
+      play: {
+        title: 'Play',
+      },
     },
-    play: {
+    geo: {
       questions: {
         capitalFrom: 'From which country is the capital \'%s\'?',
         capitalOf: 'What is the capital of %s?',
@@ -28,8 +31,11 @@ const lang = {
       configuration: {
         title: 'Configuración',
       },
+      play: {
+        title: 'Jugar',
+      },
     },
-    play: {
+    geo: {
       questions: {
         capitalFrom: '¿De qué país es capital \'%s\'?',
         capitalOf: '¿Cuál es la capital de %s?',

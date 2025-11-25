@@ -1,6 +1,6 @@
 import { Title, View } from '@base';
 import { StyleSheet } from 'react-native';
-import { useNavigator, useToast } from 'alambre';
+import { useNavigator } from 'alambre';
 import { useLang, useLightDark } from '@config';
 import { BorderButton } from 'node_modules/alambre/dist/components/base/input/buttons';
 
@@ -13,36 +13,50 @@ export default () => {
       },
     },
   } = useLightDark();
-  const { setMessage } = useToast();
   const { navigate } = useNavigator();
-  const { lang } = useLang();
+  const {
+    lang: {
+      pages: {
+        home: { title },
+        play: { title: playTitle },
+        configuration: { title: configurationTitle },
+      },
+    },
+  } = useLang();
 
-  const onPressOut = () => {
-    navigate('configuration');
-    setMessage({
-      content: 'No lo hagas!',
-      type: 'error',
-      duration: 7000,
-    });
-  };
+  const buttons = [
+    {
+      label: playTitle,
+      goTo: 'play',
+    },
+    {
+      label: configurationTitle,
+      goTo: 'configuration',
+    },
+  ];
 
   return (
     <View style={styles.contenedor}>
-      <Title text={lang.pages.home.title} />
-      <BorderButton
-        label='Configuration'
-        style={{ width: '70%' }}
-        textStyle={{
-          color,
-          borderColor: color,
-          textAlign: 'center',
-          borderWidth: 2,
-          borderRadius: 15,
-          padding: 15,
-          ...subTitle,
-        }}
-        onPressOut={onPressOut}
-      />
+      <Title text={title} />
+      {
+        buttons.map(({ label, goTo }, i) => (
+          <BorderButton
+            label={label}
+            style={{ width: '70%' }}
+            textStyle={{
+              color,
+              borderColor: color,
+              textAlign: 'center',
+              borderWidth: 2,
+              borderRadius: 15,
+              padding: 15,
+              ...subTitle,
+            }}
+            onPressOut={() => navigate(goTo)}
+            key={i}
+          />
+        ))
+      }
     </View>
   );
 };
