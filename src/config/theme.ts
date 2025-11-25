@@ -23,6 +23,11 @@ const light = {
     backgroundColor: '#D9CFC7',
     text: 'black',
   },
+  status: {
+    right: '#73AF6F',
+    wrong: '#d34d4dff',
+    warning: 'orange',
+  },
   ...same,
 };
 
@@ -32,6 +37,11 @@ const dark = {
   toast: {
     backgroundColor: '#F9F8F6',
     text: 'black',
+  },
+  status: {
+    right: '#2ecc71',
+    wrong: 'red',
+    warning: 'orange',
   },
   ...same,
 };
