@@ -6,7 +6,8 @@
     "paths": {
       "@utils": ["src/utils"],
       "@config": ["src/config"],
-      "@base": ["src/components/base"]
+      "@base": ["src/components/base"],
+      "@types": ["src/config/types"]
     }
   }
 }
