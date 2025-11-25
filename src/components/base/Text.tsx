@@ -6,7 +6,7 @@ export default ({ style, ...props }: AnimadoTypes.AnimadoTextProps) => {
   const { theme: { color } } = useLightDark();
   return (
     <AnimadoText
-      style={[style,  { color }]}
+      style={[{ color }, style]}
       {...props}
     />
   );
