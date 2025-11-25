@@ -1,5 +1,5 @@
 import type { Topology } from 'topojson-specification';
-import type { CountryCollection, WorldData, CountryFeature, ISO_2 } from '@types';
+import type { CountryCollection, WorldData, CountryFeature, ISO_2, Continent } from '@types';
 import { feature } from 'topojson-client';
 import world from 'world-atlas/countries-110m.json';
 import worldDataRaw from '../../assets/data/countries.json';
@@ -27,3 +27,9 @@ export const getCountries = (targets: ISO_2[] = []) => {
 export const getCountry = (code: ISO_2) => (
   worldGeo.features.find((f) => (f.properties.iso2 as ISO_2) === code)
 );
+
+export const getContinentCountries = (continent: Continent) => {
+  return worldGeo.features.filter(
+    (f) => f.properties.continent === continent,
+  );
+};
