@@ -12,6 +12,12 @@ const lang = {
         title: 'Configuration',
       },
     },
+    play: {
+      questions: {
+        capitalFrom: 'From which country is the capital \'%s\'?',
+        capitalOf: 'What is the capital of %s?',
+      },
+    },
   },
   es: {
     hi: 'Hola!',
@@ -21,6 +27,12 @@ const lang = {
       },
       configuration: {
         title: 'Configuración',
+      },
+    },
+    play: {
+      questions: {
+        capitalFrom: '¿De qué país es capital \'%s\'?',
+        capitalOf: '¿Cuál es la capital de %s?',
       },
     },
   },
