@@ -2,6 +2,7 @@ import { View } from '@base';
 import { useLightDark } from '@config';
 import { ToggleLightDark } from 'alambre';
 import { StyleSheet } from 'react-native';
+import ToggleLang from '../base/to-alambre/ToggleLang';
 
 export default () => {
   const {
@@ -16,6 +17,7 @@ export default () => {
         setLeft={currThemeName === 'light'}
         style={styles.toggle}
       />
+      <ToggleLang style={styles.toggle} />
     </View>
   );
 };
