@@ -2205,32 +2205,6 @@
       "en": "Fiji"
     }
   },
-  "238": {
-    "iso2": "FK",
-    "iso3": "FLK",
-    "fips": "FK",
-    "country": "Falkland Islands",
-    "capital": "Stanley",
-    "area_km2": "12173",
-    "population": "2638",
-    "continent": "SA",
-    "tld": ".fk",
-    "currency_code": "FKP",
-    "currency_name": "Pound",
-    "phone": "500",
-    "postal_format": "FIQQ 1ZZ",
-    "postal_regex": "FIQQ 1ZZ",
-    "languages": [
-      "en-FK"
-    ],
-    "geonameid": "3474414",
-    "neighbours": [],
-    "equivalent_fips_code": "",
-    "alternateNames": {
-      "es": "Islas Malvinas",
-      "en": "Falkland Islands"
-    }
-  },
   "583": {
     "iso2": "FM",
     "iso3": "FSM",
